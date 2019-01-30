@@ -1,7 +1,7 @@
-Django-CRM’s documentation:
+# Django-CRM’s documentation:
 --------------------------
 
-Introduction:
+## Introduction:
 ----------------
 Django-CRM provides a dashboard where you can manage customers at sales of the organization. It Provides to manage leads information and its activity, track issues from leads, contacts to send emails.
 
