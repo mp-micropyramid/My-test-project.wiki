@@ -11,13 +11,13 @@ Modules used:
 * Django = 1.9.6
 * JQuery >= 1.7
 
-**Modules used:**
+### **Modules used:**
 * Python >= 2.6 (or Python 3.4)
 * Django = 1.9.6
 * JQuery >= 1.7
 * django-simple-pagination
 
-**This project contains the following modules.**
+### **This project contains the following modules.**
 
  1. Contacts
  2. Accounts
