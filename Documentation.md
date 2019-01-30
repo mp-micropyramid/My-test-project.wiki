@@ -1,5 +1,4 @@
 Django-CRM’s documentation:
-
 --------------------------
 --------------------------
 Introduction:
