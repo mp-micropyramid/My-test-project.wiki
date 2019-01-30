@@ -12,6 +12,7 @@ Modules used:
 * Python >= 2.6 (or Python 3.4)
 * Django = 1.9.6
 * JQuery >= 1.7
+
 **Modules used:**
 * Python >= 2.6 (or Python 3.4)
 * Django = 1.9.6
