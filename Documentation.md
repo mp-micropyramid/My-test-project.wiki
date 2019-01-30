@@ -9,19 +9,19 @@ Source Code is available in Micropyramid Repository(https://github.com/MicroPyra
 
 Modules used:
 
-Python >= 2.6 (or Python 3.4)
-Django = 1.9.6
-JQuery >= 1.7
-Modules used:
-Python >= 2.6 (or Python 3.4)
-Django = 1.9.6
-JQuery >= 1.7
-django-simple-pagination
-This project contains the following modules.
+* Python >= 2.6 (or Python 3.4)
+* Django = 1.9.6
+* JQuery >= 1.7
+**Modules used:**
+* Python >= 2.6 (or Python 3.4)
+* Django = 1.9.6
+* JQuery >= 1.7
+* django-simple-pagination
 
-Contacts
-Accounts
-Cases
-Leads
-Oppurtunity
-Planner
+**This project contains the following modules.**
+
+ 1. Contacts
+ 2. Accounts
+ 3. Cases
+ 4. Leads
+ 5. Oppurtunity
