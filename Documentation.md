@@ -19,8 +19,8 @@ Modules used:
 
 ### **This project contains the following modules.**
 
- 1. Contacts
- 2. Accounts
- 3. Cases
- 4. Leads
- 5. Oppurtunity
+ 1. Accounts
+ 2. Contacts
+ 3. Leads
+ 4. Oppurtunity
+ 5. Cases
